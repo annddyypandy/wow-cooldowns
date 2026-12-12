@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#140E09">
+  <meta name="description" content="Profession cooldown timers for characters on different accounts.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cooldowns">
+  <title>WoW Profession Cooldowns</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gold-bar"></div>
+  <header>
+    <div class="header-inner">
+      <div class="titles">
+        <h1>Profession Cooldowns</h1>
+        <p id="next-line">Loading timers…</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="add-button" class="primary">Add character</button>
+        <button type="button" id="settings-button" class="ghost">Settings</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div id="list" class="list"></div>
+    <p id="status" class="status"></p>
+  </main>
+  <dialog id="sheet">
+    <form id="sheet-form">
+      <h2 id="sheet-title"></h2>
+      <div id="sheet-body"></div>
+      <p id="sheet-error" class="error" role="alert"></p>
+      <div id="sheet-actions" class="sheet-actions"></div>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

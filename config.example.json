@@ -1,0 +1,31 @@
+{
+  // Copy this over config.json, replace the sample characters, then click Reload.
+  // Daily profession crafts in WoW are often 20 hours. Weekly crafts are usually 7 days.
+  // timer examples: 20h, 24h, 2d, 3d, 7d, 1d12h, 90m
+  // Keep id the same if you rename a character, so the running timer stays attached.
+  // The app rewrites config.json after you add or edit a cooldown in the window.
+  "version": 1,
+  "remind_again_minutes": 60,
+  "play_sound": true,
+  "start_with_windows": false,
+  "cooldowns": [
+    {
+      "id": "account-1-thrall-alchemy-transmute",
+      "account": "Account 1",
+      "character": "Thrall",
+      "realm": "Area 52",
+      "profession": "Alchemy",
+      "cooldown": "Transmute",
+      "timer": "20h"
+    },
+    {
+      "id": "account-2-jaina-tailoring-cloth",
+      "account": "Account 2",
+      "character": "Jaina",
+      "realm": "Silvermoon",
+      "profession": "Tailoring",
+      "cooldown": "Cloth cooldown",
+      "timer": "7d"
+    }
+  ]
+}

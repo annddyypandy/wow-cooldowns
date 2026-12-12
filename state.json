@@ -1,0 +1,39 @@
+{
+    "seenTrayHint":  true,
+    "window":  {
+                   "left":  790,
+                   "top":  326,
+                   "width":  980,
+                   "height":  740
+               },
+    "timers":  {
+                   "wow1-annddyy-judge-tailoring-mooncloth":  {
+                                                                  "readyAt":  "2026-12-13T13:40:21.8228405+00:00",
+                                                                  "lastNotifiedAt":  null
+                                                              },
+                   "wow1-follow-arrow-alchemy-transmute-arcanite":  {
+                                                                        "readyAt":  "2026-12-13T18:40:39.3061244+00:00",
+                                                                        "lastNotifiedAt":  null
+                                                                    },
+                   "wow1-annddyy-judge-alchemy-transmute-arcanite":  {
+                                                                         "readyAt":  "2026-12-14T20:22:00.3573102+00:00",
+                                                                         "lastNotifiedAt":  null
+                                                                     },
+                   "beeby1989-thatdamn-rogue-tailoring-mooncloth":  {
+                                                                        "readyAt":  "2026-12-15T11:41:34.8013849+00:00",
+                                                                        "lastNotifiedAt":  null
+                                                                    },
+                   "wow1-follow-arrow-leatherworking-salt-shaker":  {
+                                                                        "readyAt":  "2026-12-14T11:40:53.8958153+00:00",
+                                                                        "lastNotifiedAt":  null
+                                                                    },
+                   "beeby1989-thatdamn-rogue-alchemy-transmute-arcanite":  {
+                                                                               "readyAt":  "2026-12-14T20:23:41.4939485+00:00",
+                                                                               "lastNotifiedAt":  null
+                                                                           },
+                   "beeby11-dispels-xoxo-tailoring-mooncloth":  {
+                                                                    "readyAt":  "2026-12-14T13:42:12.5748862+00:00",
+                                                                    "lastNotifiedAt":  null
+                                                                }
+               }
+}

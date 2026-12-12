@@ -1,0 +1,69 @@
+{
+    "version":  1,
+    "remind_again_minutes":  60,
+    "play_sound":  true,
+    "start_with_windows":  true,
+    "cooldowns":  [
+                      {
+                          "id":  "beeby11-dispels-xoxo-tailoring-mooncloth",
+                          "account":  "Beeby11",
+                          "character":  "Dispels xoxo",
+                          "realm":  "PVP",
+                          "profession":  "Tailoring",
+                          "cooldown":  "Mooncloth",
+                          "timer":  "95h"
+                      },
+                      {
+                          "id":  "wow1-follow-arrow-alchemy-transmute-arcanite",
+                          "account":  "WOW1",
+                          "character":  "Follow Arrow",
+                          "realm":  "PVP",
+                          "profession":  "Alchemy",
+                          "cooldown":  "Transmute Arcanite",
+                          "timer":  "48h"
+                      },
+                      {
+                          "id":  "wow1-follow-arrow-leatherworking-salt-shaker",
+                          "account":  "WOW1",
+                          "character":  "Follow Arrow",
+                          "realm":  "PVP",
+                          "profession":  "Leatherworking",
+                          "cooldown":  "Salt Shaker",
+                          "timer":  "71h"
+                      },
+                      {
+                          "id":  "wow1-annddyy-judge-alchemy-transmute-arcanite",
+                          "account":  "WOW1",
+                          "character":  "Annddyy Judge",
+                          "realm":  "PVP",
+                          "profession":  "Alchemy",
+                          "cooldown":  "Transmute Arcanite",
+                          "timer":  "48h"
+                      },
+                      {
+                          "id":  "wow1-annddyy-judge-tailoring-mooncloth",
+                          "account":  "WOW1",
+                          "character":  "Annddyy Judge",
+                          "realm":  "PVP",
+                          "profession":  "Tailoring",
+                          "cooldown":  "Mooncloth",
+                          "timer":  "95h"
+                      },
+                      {
+                          "id":  "beeby1989-thatdamn-rogue-alchemy-transmute-arcanite",
+                          "account":  "Beeby1989",
+                          "character":  "Thatdamn Rogue",
+                          "profession":  "Alchemy",
+                          "cooldown":  "Transmute Arcanite",
+                          "timer":  "48h"
+                      },
+                      {
+                          "id":  "beeby1989-thatdamn-rogue-tailoring-mooncloth",
+                          "account":  "Beeby1989",
+                          "character":  "Thatdamn Rogue",
+                          "profession":  "Tailoring",
+                          "cooldown":  "Mooncloth",
+                          "timer":  "95h"
+                      }
+                  ]
+}
